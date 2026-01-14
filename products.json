@@ -1,0 +1,13 @@
+[
+  { "website": "Amazon", "title": "Dell XPS 13 Laptop", "price": 1499 },
+  { "website": "Amazon", "title": "MacBook Pro 14 Inch", "price": 1999 },
+  { "website": "Amazon", "title": "HP Spectre x360", "price": 1299 },
+
+  { "website": "eBay", "title": "Dell XPS 13 Laptop", "price": 1450 },
+  { "website": "eBay", "title": "MacBook Pro 14 Inch", "price": 1975 },
+  { "website": "eBay", "title": "HP Spectre x360", "price": 1280 },
+
+  { "website": "Walmart", "title": "Dell XPS 13 Laptop", "price": 1500 },
+  { "website": "Walmart", "title": "MacBook Pro 14 Inch", "price": 1980 },
+  { "website": "Walmart", "title": "HP Spectre x360", "price": 1300 }
+]
